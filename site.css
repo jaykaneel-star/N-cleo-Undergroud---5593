@@ -1,0 +1,99 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+body {
+  background: #0b0b0b;
+  color: #f1f1f1;
+}
+
+/* LOGO */
+.logo {
+  font-size: 2.6rem;
+  letter-spacing: 4px;
+  color: #88bb5f;
+  animation: glitch 1.5s infinite;
+}
+
+@keyframes glitch {
+  0% { text-shadow: 2px 2px #000; }
+  50% { text-shadow: -2px -2px #03e016; }
+  100% { text-shadow: 2px 2px #000; }
+}
+
+header {
+  padding: 30px;
+  text-align: center;
+  border-bottom: 1px solid #222;
+}
+
+nav {
+  margin-top: 15px;
+}
+
+nav a {
+  color: #fff;
+  margin: 0 12px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #15b946;
+}
+
+section {
+  padding: 70px 10%;
+}
+
+h2 {
+  margin-bottom: 25px;
+  color: #11bb58;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px,1fr));
+  gap: 25px;
+}
+
+.card {
+  background: #111;
+  padding: 25px;
+  border: 1px solid #222;
+}
+
+.card h3 {
+  margin-bottom: 10px;
+}
+
+button {
+  margin-top: 10px;
+  padding: 12px 25px;
+  background: #12b628;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background: #fff;
+  color: #000;
+}
+
+input {
+  padding: 10px;
+  margin: 5px 0;
+  width: 100%;
+}
+
+footer {
+  padding: 30px;
+  text-align: center;
+  border-top: 1px solid #222;
+  color: #777;
+  font-size: 0.85rem;
+}
+

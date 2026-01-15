@@ -1,0 +1,48 @@
+body {
+  background: #0b0b0b;
+  color: #0c7e4e;
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+.beat-container {
+  max-width: 420px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.beat-cover {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+}
+
+h1 {
+  margin: 20px 0 10px;
+  font-size: 22px;
+  letter-spacing: 1px;
+}
+
+audio {
+  width: 100%;
+  margin: 15px 0;
+}
+
+.beat-info {
+  font-size: 14px;
+  opacity: 0.8;
+  line-height: 1.6;
+}
+
+.buy-btn {
+  display: block;
+  margin-top: 20px;
+  padding: 14px;
+  background: #e63946;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+}
